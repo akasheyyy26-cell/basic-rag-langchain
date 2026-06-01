@@ -1,0 +1,7 @@
+Python is a programming language.
+
+Machine Learning is a subset of Artificial Intelligence.
+
+Deep Learning is a subset of Machine Learning.
+
+RAG stands for Retrieval Augmented Generation.
